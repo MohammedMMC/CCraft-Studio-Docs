@@ -17,10 +17,10 @@ const config = {
   future: {
     v4: true,
   },
-  url: "https://ccraft.studio/",
+  url: "https://docs.ccraft.studio/",
   baseUrl: "/",
   organizationName: "MohammedMMC",
-  projectName: "CCraft-Studio",
+  projectName: "CCraft-Studio-Docs",
   onBrokenLinks: "throw",
   markdown: {
     hooks: {

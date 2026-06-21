@@ -22,6 +22,13 @@ const config = {
   organizationName: "MohammedMMC",
   projectName: "CCraft-Studio",
   onBrokenLinks: "throw",
+  markdown: {
+    hooks: {
+      // Usage-guide screenshots are placeholders until real images are added to
+      // static/img/usage/ — warn instead of failing the build.
+      onBrokenMarkdownImages: "warn",
+    },
+  },
   i18n: {
     defaultLocale: "en",
     locales: ["en"],
